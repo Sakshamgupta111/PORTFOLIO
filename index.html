@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saksham Gupta | Cyber Portfolio</title>
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Grid Scanline Overlay -->
+    <div class="scanlines"></div>
+    <!-- Particle Network Background Canvas -->
+    <canvas id="particle-network"></canvas>
+
+    <!-- Custom Animated Cursor tracking -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-glow-ring"></div>
+
+    <nav class="neon-nav">
+        <a href="#hero" class="brand">S.G<span class="blink">_</span></a>
+        <ul>
+            <li><a href="#about">01. About</a></li>
+            <li><a href="#skills">02. Skills</a></li>
+            <li><a href="#projects">03. Projects</a></li>
+            <li><a href="#terminal-section">04. Terminal</a></li>
+            <li><a href="#certs">05. Certs</a></li>
+            <li><a href="#training">06. Training</a></li>
+            <li><a href="#activities">07. Impact</a></li>
+            <li><a href="#contact">08. Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="hero" class="scroll-reveal">
+            <div class="hero-content">
+                <p class="subtitle">SYS.INIT: PORTFOLIO_LOADED</p>
+                <h1 class="glitch" data-text="SAKSHAM GUPTA">SAKSHAM GUPTA</h1>
+                <h2 class="role typing-text">Software Engineer | Data Analyst</h2>
+                <div class="hero-stats">
+                    <div class="stat"><span class="count-up" data-target="13">0</span><span class="accent">+</span> Certifications</div>
+                    <div class="stat"><span class="count-up" data-target="4">0</span><span class="accent">+</span> Key Projects</div>
+                    <div class="stat">GPA <span class="accent">6.67</span></div>
+                </div>
+                <div class="btn-group">
+                    <a href="#projects" class="cyber-btn primary-btn"><span>//</span> View_Projects</a>
+                    <a href="#contact" class="cyber-btn secondary-btn"><span>//</span> Init_Comm</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About / Education / Certs -->
+        <section id="about" class="scroll-reveal section-padding">
+            <h2 class="section-title"><span class="neon-text">01.</span> INITIALIZE_BACKGROUND</h2>
+            <div class="grid-container">
+                <!-- Profile Summary -->
+                <div class="grid-card" style="margin-bottom: 2rem;">
+                    <h3><i class="fas fa-user-astronaut"></i> PROFILE_SUMMARY</h3>
+                    <div class="about-content" style="display: flex; gap: 2rem; align-items: center; flex-wrap: wrap; margin-top: 1.5rem;">
+                        <div class="profile-img-container" style="flex: 1; min-width: 200px; max-width: 300px; margin: 0 auto;">
+                            <!-- Placeholder image path set to assets/profile/me.jpg -->
+                            <img src="assets/profile/me.jpg" alt="Saksham Gupta" onerror="this.src='https://via.placeholder.com/300x400/111/0ff?text=Saksham+Gupta'" style="width: 100%; border-radius: 10px; border: 2px solid var(--neon-cyan); box-shadow: 0 0 15px rgba(0, 255, 255, 0.2); object-fit: cover;">
+                        </div>
+                        <div class="profile-text" style="flex: 2; min-width: 300px; color: #a0a0b0; line-height: 1.8;">
+                            <p>I am <strong style="color: var(--neon-cyan);">Saksham Gupta</strong>, a highly motivated Computer Science Engineering student with a strong blend of software development and data analytics expertise. Proficient in Python, C++, and data visualization tools such as Excel and Power BI, I have developed impactful real-world projects including IoT-based automation systems and data-driven analytical dashboards.</p>
+                            <p style="margin-top: 1rem;">With <strong style="color: var(--neon-pink);">100+ problems solved</strong> on LeetCode, I possess strong problem-solving abilities and a solid understanding of data structures and algorithms, further strengthened through intensive industry-oriented training. I bring a results-driven mindset, adaptability, and a commitment to continuous learning, and I am eager to contribute to building efficient, scalable, and innovative solutions in software engineering and data-focused roles.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid-card">
+                    <h3><i class="fas fa-graduation-cap"></i> EDUCATION</h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <h4>B.Tech in Computer Science & Engineering</h4>
+                            <p class="institution">Lovely Professional University | Phagwara, Punjab</p>
+                            <p class="date">Aug 2023 - Present</p>
+                            <p>CGPA: <span class="neon-text">6.67</span></p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <h4>Intermediate (PCM)</h4>
+                            <p class="institution">Modal Public School | Giridih, Jharkhand</p>
+                            <p class="date">Mar 2021 - May 2023</p>
+                            <p>Percentage: <span class="neon-text">73%</span></p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <h4>Matriculation</h4>
+                            <p class="institution">LNP Public School | Giridih, Jharkhand</p>
+                            <p class="date">Mar 2020 - May 2021</p>
+                            <p>Percentage: <span class="neon-text">67%</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="scroll-reveal section-padding">
+            <h2 class="section-title"><span class="neon-text">02.</span> WEAPONS_INVENTORY</h2>
+            
+            <div class="tabs-container">
+                <div class="tab-buttons">
+                    <button class="tab-btn active" data-target="lang-skills">Languages</button>
+                    <button class="tab-btn" data-target="tools-skills">Tools & Platforms</button>
+                    <button class="tab-btn" data-target="soft-skills">Soft Skills</button>
+                </div>
+
+                <div class="tab-content">
+                    <div class="tab-pane active" id="lang-skills">
+                        <div class="skill-row">
+                            <div class="skill-info"><span><i class="fab fa-cuttlefish"></i> C++</span></div>
+                        </div>
+                        <div class="skill-row">
+                            <div class="skill-info"><span><i class="fab fa-python"></i> Python</span></div>
+                        </div>
+                        <div class="skill-row">
+                            <div class="skill-info"><span><i class="fab fa-java"></i> Java</span></div>
+                        </div>
+                        <div class="skill-row">
+                            <div class="skill-info"><span><i class="fas fa-c"></i> C</span></div>
+                        </div>
+                        <div class="skill-row">
+                            <div class="skill-info"><span><i class="fab fa-html5"></i> CSS / HTML</span></div>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane" id="tools-skills">
+                        <div class="skill-row">
+                            <div class="skill-info"><span><i class="fas fa-database"></i> MySQL</span></div>
+                        </div>
+                        <div class="skill-row">
+                            <div class="skill-info"><span><i class="fas fa-chart-bar"></i> PowerBI</span></div>
+                        </div>
+                        <div class="skill-row">
+                            <div class="skill-info"><span><i class="fas fa-file-excel"></i> Excel</span></div>
+                        </div>
+                        <div class="skill-row">
+                            <div class="skill-info"><span><i class="fab fa-github"></i> Git & GitHub</span></div>
+                        </div>
+                        <div class="skill-row">
+                            <div class="skill-info"><span><i class="fas fa-book-open"></i> Jupyter Notebook</span></div>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane" id="soft-skills">
+                        <div class="skill-row">
+                            <div class="skill-info"><span><i class="fas fa-puzzle-piece"></i> Problem-Solving</span></div>
+                        </div>
+                        <div class="skill-row">
+                            <div class="skill-info"><span><i class="fas fa-users"></i> Team Player</span></div>
+                        </div>
+                        <div class="skill-row">
+                            <div class="skill-info"><span><i class="fas fa-tasks"></i> Project Management</span></div>
+                        </div>
+                        <div class="skill-row">
+                            <div class="skill-info"><span><i class="fas fa-sync-alt"></i> Adaptability</span></div>
+                        </div>
+                        <div class="skill-row">
+                            <div class="skill-info"><span><i class="fas fa-balance-scale"></i> Decision-Making</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="scroll-reveal section-padding">
+            <h2 class="section-title"><span class="neon-text">03.</span> ARCHIVES / PROJECTS</h2>
+            
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card spotlight-card">
+                    <div class="card-inner">
+                        <div class="project-image-container">
+                            <img src="assets/projects/smart-roof.jpg" alt="Smart Roof System">
+                        </div>
+                        <div class="project-header">
+                            <div class="folder-icon"><i class="far fa-folder"></i></div>
+                            <div class="links">
+                                <a href="https://github.com/Sakshamgupta111" target="_blank"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <h3 class="project-title">Smart Roof System</h3>
+                        <p class="project-date">Nov 2023</p>
+                        <p class="project-desc">Built an automated rooftop system with real-time rain detection and servo-based movement to retract and redeploy clothes during weather changes. Reduced manual effort by ~90%.</p>
+                        <div class="project-tech">
+                            <span>Arduino Uno</span>
+                            <span>IoT Sensor</span>
+                            <span>Servo</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card spotlight-card">
+                    <div class="card-inner">
+                        <div class="project-image-container">
+                            <img src="assets/projects/fifa-dashboard.png" alt="FIFA Analytics Dashboard">
+                        </div>
+                        <div class="project-header">
+                            <div class="folder-icon"><i class="far fa-folder"></i></div>
+                            <div class="links">
+                                <a href="https://linkedin.com/in/saksham-gupta-270615278" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                        <h3 class="project-title">FIFA Player Analytics Dashboard</h3>
+                        <p class="project-date">Mar 2025</p>
+                        <p class="project-desc">Analyzed and improved customer satisfaction and loyalty by 50% visualizing key metrics, understanding popular categories/sizes, enabling targeted marketing. Revamped inventory management.</p>
+                        <div class="project-tech">
+                            <span>MS Excel</span>
+                            <span>Data Cleaning</span>
+                            <span>Pivot Tables</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card spotlight-card">
+                    <div class="card-inner">
+                        <div class="project-image-container">
+                            <img src="assets/projects/ev-analysis.png" alt="EV Data Analysis" onerror="this.src='https://via.placeholder.com/600x400/111/0ff?text=EV+Data'">
+                        </div>
+                        <div class="project-header">
+                            <div class="folder-icon"><i class="far fa-folder"></i></div>
+                            <div class="links">
+                                <a href="https://linkedin.com/in/saksham-gupta-270615278" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                        <h3 class="project-title">Electric Vehicle Data Analysis</h3>
+                        <p class="project-date">May 2025</p>
+                        <p class="project-desc">Cleaned and prepared real-world EV registration data. Performed exploratory analysis and created visualizations to study adoption trends, EV types, top manufacturers and city-wise distribution.</p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>Pandas</span>
+                            <span>Matplotlib</span>
+                            <span>Seaborn</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card spotlight-card">
+                    <div class="card-inner">
+                        <div class="project-image-container">
+                            <img src="assets/projects/powerbi-uber.png" alt="Uber Trip Analysis Dashboard" onerror="this.src='https://via.placeholder.com/600x400/111/0ff?text=Uber+Trip+Analysis'">
+                        </div>
+                        <div class="project-header">
+                            <div class="folder-icon"><i class="far fa-folder"></i></div>
+                            <div class="links">
+                                <a href="https://www.linkedin.com/posts/sakshamgupta27_powerbi-dataanalytics-businessintelligence-activity-7407697378167865344-u_VD?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEO4_DQBRJXw_Ua0F_mfLueXMb_EPDE7TIc" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                        <h3 class="project-title">Uber Trip Analysis Dashboard</h3>
+                        <p class="project-date">2024</p>
+                        <p class="project-desc">Developed a comprehensive Power BI dashboard to analyze Uber trip details. Processed and cleaned datasets using MS Excel, and created interactive visualizations to uncover key ride patterns and metrics.</p>
+                        <div class="project-tech">
+                            <span>Power BI</span>
+                            <span>MS Excel</span>
+                            <span>Data Visualization</span>
+                            <span>Data Analysis</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Live Terminal Section -->
+        <section id="terminal-section" class="scroll-reveal section-padding">
+            <h2 class="section-title"><span class="neon-text">04.</span> INTERACTIVE_BASH</h2>
+            <div class="terminal-container">
+                <div class="terminal-header">
+                    <div class="term-btn red"></div>
+                    <div class="term-btn yellow"></div>
+                    <div class="term-btn green"></div>
+                    <span class="term-title">saksham@portfolio: ~</span>
+                </div>
+                <div class="terminal-body" id="terminal-body">
+                    <div class="term-output">System booted successfully. Type '<span class="term-cmd-highlight">help</span>' for a list of available commands.</div>
+                    <div class="term-input-line">
+                        <span class="prompt">saksham@portfolio:~$</span>
+                        <input type="text" id="terminal-input" autocomplete="off" spellcheck="false" autofocus>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certificates Gallery Section -->
+        <section id="certs" class="scroll-reveal section-padding">
+            <h2 class="section-title"><span class="neon-text">05.</span> Certificates</h2>
+            <div class="certs-grid">
+                <!-- Cert 1 -->
+                <div class="cert-card spotlight-card">
+                    <div class="card-inner">
+                        <div class="cert-image-container">
+                            <img src="assets/certs/computational-theory.png" alt="Computational Theory" onerror="this.src='https://via.placeholder.com/400x300/111/0ff?text=Computational+Theory'">
+                        </div>
+                        <div class="cert-info">
+                            <h3 class="project-title">Computational Theory</h3>
+                            <p class="institution">Infosys Springboard</p>
+                            <p class="project-date">Aug 2025</p>
+                            <a href="assets/certs/computational-theory.png" download class="download-cert-btn"><i class="fas fa-download"></i> Download</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Cert 2 -->
+                <div class="cert-card spotlight-card">
+                    <div class="card-inner">
+                        <div class="cert-image-container">
+                            <img src="assets/certs/chatgpt-made-easy.png" alt="ChatGPT Made Easy" onerror="this.src='https://via.placeholder.com/400x300/111/0ff?text=ChatGPT+Made+Easy'">
+                        </div>
+                        <div class="cert-info">
+                            <h3 class="project-title">ChatGPT Made Easy: AI Essentials</h3>
+                            <p class="institution">Udemy</p>
+                            <p class="project-date">Aug 2025</p>
+                            <a href="assets/certs/chatgpt-made-easy.png" download class="download-cert-btn"><i class="fas fa-download"></i> Download</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Cert 3 -->
+                <div class="cert-card spotlight-card">
+                    <div class="card-inner">
+                        <div class="cert-image-container">
+                            <img src="assets/certs/build-gen-ai-apps.png" alt="Build Generative AI Apps" onerror="this.src='https://via.placeholder.com/400x300/111/0ff?text=Build+Gen+AI+Apps'">
+                        </div>
+                        <div class="cert-info">
+                            <h3 class="project-title">Build Generative AI Apps with No-Code Tools</h3>
+                            <p class="institution">Udemy</p>
+                            <p class="project-date">Aug 2025</p>
+                            <a href="assets/certs/build-gen-ai-apps.png" download class="download-cert-btn"><i class="fas fa-download"></i> Download</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Cert 4 -->
+                <div class="cert-card spotlight-card">
+                    <div class="card-inner">
+                        <div class="cert-image-container">
+                            <img src="assets/certs/master-generative-ai.png" alt="Master Generative AI" onerror="this.src='https://via.placeholder.com/400x300/111/0ff?text=Master+Generative+AI'">
+                        </div>
+                        <div class="cert-info">
+                            <h3 class="project-title">Master Generative AI & Generative AI Tools</h3>
+                            <p class="institution">Udemy</p>
+                            <p class="project-date">Aug 2025</p>
+                            <a href="assets/certs/master-generative-ai.png" download class="download-cert-btn"><i class="fas fa-download"></i> Download</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Removed Cert 5 (Moved to Training) -->
+                <!-- Cert 6 -->
+                <div class="cert-card spotlight-card">
+                    <div class="card-inner">
+                        <div class="cert-image-container">
+                            <img src="assets/certs/deloitte-job-simulation.png" alt="Data Analytics Job Simulation" onerror="this.src='https://via.placeholder.com/400x300/111/0ff?text=Data+Analytics+Job+Simulation'">
+                        </div>
+                        <div class="cert-info">
+                            <h3 class="project-title">Data Analytics Job Simulation</h3>
+                            <p class="institution">Deloitte</p>
+                            <p class="project-date">Jun 2025</p>
+                            <a href="assets/certs/deloitte-job-simulation.png" download class="download-cert-btn"><i class="fas fa-download"></i> Download</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Cert 7 -->
+                <div class="cert-card spotlight-card">
+                    <div class="card-inner">
+                        <div class="cert-image-container">
+                            <img src="assets/certs/cloud-computing.png" alt="Cloud Computing" onerror="this.src='https://via.placeholder.com/400x300/111/0ff?text=Cloud+Computing'">
+                        </div>
+                        <div class="cert-info">
+                            <h3 class="project-title">Cloud Computing</h3>
+                            <p class="institution">NPTEL</p>
+                            <p class="project-date">Apr 2025</p>
+                            <a href="assets/certs/cloud-computing.png" download class="download-cert-btn"><i class="fas fa-download"></i> Download</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Cert 8 -->
+                <div class="cert-card spotlight-card">
+                    <div class="card-inner">
+                        <div class="cert-image-container">
+                            <img src="assets/certs/dsa-lpu.png" alt="Data Structures and Algorithm" onerror="this.src='https://via.placeholder.com/400x300/111/0ff?text=DSA+(LPU)'">
+                        </div>
+                        <div class="cert-info">
+                            <h3 class="project-title">Data Structures and Algorithm</h3>
+                            <p class="institution">LPU (iamneo)</p>
+                            <p class="project-date">Dec 2024</p>
+                            <a href="assets/certs/dsa-lpu.png" download class="download-cert-btn"><i class="fas fa-download"></i> Download</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Cert 9 -->
+                <div class="cert-card spotlight-card">
+                    <div class="card-inner">
+                        <div class="cert-image-container">
+                            <img src="assets/certs/oop-lpu.png" alt="Object Oriented Programming" onerror="this.src='https://via.placeholder.com/400x300/111/0ff?text=Object+Oriented+Programming'">
+                        </div>
+                        <div class="cert-info">
+                            <h3 class="project-title">Object Oriented Programming</h3>
+                            <p class="institution">LPU (iamneo)</p>
+                            <p class="project-date">Dec 2024</p>
+                            <a href="assets/certs/oop-lpu.png" download class="download-cert-btn"><i class="fas fa-download"></i> Download</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Cert 10 -->
+                <div class="cert-card spotlight-card">
+                    <div class="card-inner">
+                        <div class="cert-image-container">
+                            <img src="assets/certs/google-networking.png" alt="The Bits and Bytes of Computer Networking" onerror="this.src='https://via.placeholder.com/400x300/111/0ff?text=Computer+Networking'">
+                        </div>
+                        <div class="cert-info">
+                            <h3 class="project-title">The Bits and Bytes of Computer Networking</h3>
+                            <p class="institution">Google (Coursera)</p>
+                            <p class="project-date">Sep 2024</p>
+                            <a href="assets/certs/google-networking.png" download class="download-cert-btn"><i class="fas fa-download"></i> Download</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Cert 11 -->
+                <div class="cert-card spotlight-card">
+                    <div class="card-inner">
+                        <div class="cert-image-container">
+                            <img src="assets/certs/ibm-hardware.png" alt="Introduction to Hardware & OS" onerror="this.src='https://via.placeholder.com/400x300/111/0ff?text=Intro+to+Hardware+OS'">
+                        </div>
+                        <div class="cert-info">
+                            <h3 class="project-title">Introduction to Hardware & OS</h3>
+                            <p class="institution">IBM</p>
+                            <p class="project-date">Sep 2024</p>
+                            <a href="assets/certs/ibm-hardware.png" download class="download-cert-btn"><i class="fas fa-download"></i> Download</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Cert 12 -->
+                <div class="cert-card spotlight-card">
+                    <div class="card-inner">
+                        <div class="cert-image-container">
+                            <img src="assets/certs/c-programming-lpu.png" alt="Computer Programming" onerror="this.src='https://via.placeholder.com/400x300/111/0ff?text=Computer+Programming'">
+                        </div>
+                        <div class="cert-info">
+                            <h3 class="project-title">Computer Programming</h3>
+                            <p class="institution">LPU (iamneo)</p>
+                            <p class="project-date">May 2024</p>
+                            <a href="assets/certs/c-programming-lpu.png" download class="download-cert-btn"><i class="fas fa-download"></i> Download</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Cert 13 -->
+                <div class="cert-card spotlight-card">
+                    <div class="card-inner">
+                        <div class="cert-image-container">
+                            <img src="assets/certs/hackverse.png" alt="HACKVERSE 2024" onerror="this.src='https://via.placeholder.com/400x300/111/0ff?text=HACKVERSE+2024'">
+                        </div>
+                        <div class="cert-info">
+                            <h3 class="project-title">HACKVERSE 2024</h3>
+                            <p class="institution">Hackathon</p>
+                            <p class="project-date">Mar 2024</p>
+                            <a href="assets/certs/hackverse.png" download class="download-cert-btn"><i class="fas fa-download"></i> Download</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Training Section -->
+        <section id="training" class="scroll-reveal section-padding">
+            <h2 class="section-title"><span class="neon-text">06.</span> Training & Bootcamps</h2>
+            <div class="certs-grid">
+                <div class="cert-card spotlight-card" style="width: 100%; max-width: 600px; margin: 0 auto; grid-column: 1 / -1;">
+                    <div class="card-inner" style="display: flex; flex-wrap: wrap; gap: 1.5rem; align-items: center; padding: 1.5rem;">
+                        <div class="cert-image-container" style="flex: 1; min-width: 150px; max-width: 200px;">
+                            <img src="assets/certs/dsa.png" alt="Master DSA" style="width: 100%; border-radius: 8px; border: 1px solid var(--neon-cyan);">
+                        </div>
+                        <div class="cert-info" style="flex: 2; min-width: 220px; text-align: left;">
+                            <h3 class="project-title" style="font-size: 1.2rem; margin-bottom: 0.4rem; color: #fff;">Master DSA with Java/C++</h3>
+                            <p class="institution" style="color: var(--neon-cyan); font-weight: bold; font-size: 1rem;">W3Grads</p>
+                            <p class="project-date" style="margin-bottom: 0.8rem; display: inline-block; padding: 0.2rem 0.6rem; background: rgba(0, 255, 255, 0.1); border-radius: 4px; font-size: 0.85rem;">Jul 2025</p>
+                            <p style="color: #a0a0b0; line-height: 1.5; margin-bottom: 0.8rem; font-size: 0.85rem;">Intensive training bootcamp focused on Data Structures and Algorithms. Developed strong problem-solving skills in both Java and C++ to optimize code performance and tackle complex logic challenges.</p>
+                            <a href="assets/certs/dsa.png" download class="download-cert-btn" style="color: var(--neon-cyan); text-decoration: none; display: inline-flex; align-items: center; gap: 0.4rem; font-size: 0.85rem; margin-top: 0;"><i class="fas fa-download"></i> Download Certificate</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Extracurricular Activities Section -->
+        <section id="activities" class="scroll-reveal section-padding">
+            <h2 class="section-title"><span class="neon-text">07.</span> SOCIAL_IMPACT</h2>
+            <div class="certs-grid">
+                <div class="cert-card spotlight-card" style="width: 100%; max-width: 600px; margin: 0 auto; grid-column: 1 / -1;">
+                    <div class="card-inner" style="display: flex; flex-wrap: wrap; gap: 1.5rem; align-items: center; padding: 1.5rem;">
+                        <div class="cert-image-container" style="flex: 1; min-width: 150px; max-width: 200px;">
+                            <img src="assets/activities/jago-foundation.jpg" alt="Jago Foundation Social Work" style="width: 100%; border-radius: 8px; border: 1px solid var(--neon-cyan);">
+                        </div>
+                        <div class="cert-info" style="flex: 2; min-width: 220px; text-align: left;">
+                            <h3 class="project-title" style="font-size: 1.2rem; margin-bottom: 0.4rem; color: #fff;">Child Education and Protection</h3>
+                            <p class="institution" style="color: var(--neon-cyan); font-weight: bold; font-size: 1rem;">JAGO Foundation</p>
+                            <p class="project-date" style="margin-bottom: 0.8rem; display: inline-block; padding: 0.2rem 0.6rem; background: rgba(0, 255, 255, 0.1); border-radius: 4px; font-size: 0.85rem;">Jun 2024 - Jul 2024</p>
+                            <p style="color: #a0a0b0; line-height: 1.5; margin-bottom: 0.8rem; font-size: 0.85rem;">Successfully completed 30 hours of social work focused on Child Education and Protection in Giridih, Jharkhand. Recognized for hard work, commitment, and enthusiasm in advancing the foundation's mission and positively impacting the community.</p>
+                            <a href="assets/activities/jago-foundation.jpg" download class="download-cert-btn" style="color: var(--neon-cyan); text-decoration: none; display: inline-flex; align-items: center; gap: 0.4rem; font-size: 0.85rem; margin-top: 0;"><i class="fas fa-download"></i> Download Certificate</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="scroll-reveal section-padding">
+            <h2 class="section-title"><span class="neon-text">08.</span> TRANSMISSION_GATEWAY</h2>
+            <div class="contact-box">
+                <p>Establishing secure connection...</p>
+                <h1>GET IN TOUCH</h1>
+                <p class="contact-text">Currently seeking software engineering / data analyst roles. Whether you have a question or just want to say hi, my inbox is always open.</p>
+                <div class="contact-methods">
+                    <a href="mailto:sakshamgupta248@gmail.com" class="contact-item">
+                        <i class="fas fa-envelope"></i> sakshamgupta248@gmail.com
+                    </a>
+                    <a href="tel:+919835802111" class="contact-item">
+                        <i class="fas fa-phone-alt"></i> +91 9835802111
+                    </a>
+                </div>
+                <div class="social-links">
+                    <a href="https://github.com/Sakshamgupta111" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://linkedin.com/in/saksham-gupta-270615278" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+                <a href="mailto:sakshamgupta248@gmail.com" class="cyber-btn primary-btn" style="margin-top: 2rem;"><span>//</span> Ping_Me</a>
+            </div>
+        </section>
+
+        <footer>
+            <div class="footer-content">
+                <p>Designed & Built by Saksham Gupta</p>
+                <p class="footer-sys">SYSTEM <span class="neon-text">ONLINE</span> | STABLE</p>
+            </div>
+        </footer>
+    </main>
+    
+    <script src="script.js"></script>
+</body>
+</html>
